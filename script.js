@@ -73,7 +73,7 @@ function mostrarEstu(){
 function filtrarEstu(){
 let lista = document.getElementById("lista")
 lista.innerHTML = "";
-let mayores = estudiantes.filter(est =>est.edad>=18 );
+let mayores = estudiantes.filter(est =>est.edad>=18 ); 
 
 mayores.forEach(est => {
      let item = document.createElement("li");
